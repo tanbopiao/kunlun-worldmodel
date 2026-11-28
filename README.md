@@ -1,5 +1,9 @@
 # kunlun-worldmodel
 
+> **命名即种子（Naming as Seed）**：本仓从道统命名生长而来——名字承载「命名 → 逻辑本体 → 架构 → 算子」的映射，架构从名字里长出来。
+> 理念全文：《[命名即种子：从道统长出的软件生长范式](https://www.huodouai.com/whitepaper/naming-as-seed-article-20261128.html)》 · 仓库全景：[开源窗户](https://www.huodouai.com/whitepaper/opensource-window-20261128.html)
+
+
 **Kunlun · Eastern-Mythology World Model**
 
 A world model built on Eastern mythology — mountains, veins, patrols and

@@ -56,3 +56,10 @@ lat.replay(trace)                  # 覆盘：True = 可复算
 - Status: seed v0.1 / architecture trunk running
 - License: Apache-2.0
 - Homepage: https://huodouai.com
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
